@@ -1,6 +1,6 @@
 # DoH Servers Ruleset - 境外 DoH (建议代理)
 # Auto-generated from curl/curl wiki
-# Generated at: 2026-11-30 07:22:55
+# Generated at: 2026-12-01 15:17:21
 # Total domains: 205
 # Format: Mihomo rule-provider (behavior: domain)
 
@@ -125,7 +125,7 @@ payload:
   - wurzn.hagezi.org
   # Hakase
   - hnsdoh.com
-  # Hostux.net
+  # HostuxDNS
   - doth.huque.com
   # Huque
   - dns1.in-berlin.de
